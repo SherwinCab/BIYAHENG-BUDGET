@@ -1,76 +1,186 @@
-# Biyahe Budget: A Commuter's Fare and Budget Tracker ✧
+# 🚍 Biyahe Budget: A Commuter's Fare and Budget Tracker
 
-Biyahe Budget is a Java-based application designed to help commuters in Batangas calculate and manage their transportation expenses when riding jeepneys and tricycles. It allows users to calculate individual, duo, and group fares based on their destinations and passenger types.
+*"Making Every Ride Easier to Calculate and Every Budget Easier to Manage."*
 
-The system also applies student discounts, generates fare receipts, saves trip details during program use, and helps users monitor their transportation budget.
+## 📌 Project Overview
 
-Many commuters, especially students, have difficulty knowing the exact amount they need to pay when traveling. This becomes more challenging when several passengers ride together but get off at different destinations. Biyahe Budget aims to make fare calculations easier, help commuters avoid overpaying, and allow them to manage their daily or weekly transportation expenses.
+Biyahe Budget is a Java-based console application designed to help commuters in Batangas calculate and manage their transportation expenses when riding jeepneys and tricycles.
 
-✧ **Who Can Use Biyahe Budget?**
+The system allows users to calculate individual, duo, and group fares based on their destinations and passenger types. It also applies student discounts, generates fare receipts, and records trip details while the program is running.
 
-- **Students** – Calculate discounted fares and monitor their daily or weekly transportation expenses.
-- **Regular Commuters** – Calculate regular fares for individual or group trips and manage their transportation budget.
+This project aims to help commuters, especially students, avoid confusion when calculating transportation fares and make it easier to monitor their daily or weekly transportation budget.
 
----
+## ✨ Project Features
 
-### What Biyahe Budget Cannot Do? ݁₊ ⊹ . ݁˖ . ݁
+- *Individual Fare Calculation* – Calculates the transportation fare for a single passenger.
+- *Duo Fare Calculation* – Calculates fares for two passengers.
+- *Group Fare Calculation* – Calculates fares for multiple passengers, including those traveling to different destinations.
+- *Student Discount* – Applies discounted fares for eligible student passengers.
+- *Fare Receipt Generation* – Displays a receipt containing the passenger's trip and fare details.
+- *Trip Recording* – Saves trip information while the program is running.
+- *Budget Monitoring* – Helps commuters track their transportation expenses.
 
-While Biyahe Budget can calculate transportation fares, apply student discounts, and track expenses, it also has some limitations.
+## 💻 OOP Principles Applied
 
-- It only supports jeepneys and tricycles. Other transportation options, such as buses, taxis, and ride-hailing services, are not included.
+Biyahe Budget uses the four fundamental principles of Object-Oriented Programming (OOP) to organize its system and make the code easier to manage.
+
+| OOP Principle | Description |
+|---|---|
+| *Encapsulation* | Organizes data and related methods within classes to protect and manage information. |
+| *Inheritance* | Allows classes to inherit properties and methods from another class, reducing repeated code. |
+| *Polymorphism* | Allows methods to perform different behaviors depending on the object or situation. |
+| *Abstraction* | Hides unnecessary implementation details and focuses on the important functions of the system. |
+
+## 📁 Project Structure
+
+The project files are organized into different folders to keep the source code and supporting files properly arranged.
+
+text
+BiyaheBudget/
+│
+├── lib/
+│
+├── model/
+│
+├── passenger/
+│
+├── transport/
+│
+├── util/
+│
+├── .gitignore
+│
+└── README.md
+
+### Folder Description
+
+| Folder/File | Description |
+|---|---|
+| *lib/* | Contains library files and dependencies used by the project. |
+| *model/* | Organizes the model classes and data used by the application. |
+| *passenger/* | Contains classes related to passengers and passenger information. |
+| *transport/* | Contains transportation-related classes, such as Jeepney and Tricycle. |
+| *util/* | Contains utility classes and supporting functions used by the application. |
+| *.gitignore* | Specifies files and folders that Git should ignore. |
+| *README.md* | Contains the project's overview, features, instructions, and documentation. |
+
+### UML Diagrams
+
+The UML diagrams illustrate the structure and relationships of the classes used in Biyahe Budget.
+
+- Class Diagram
+- Use Case Diagram (if included in the project)
+
+Insert your actual UML diagrams here.
+
+## ▶️ How to Run the Program
+
+Follow these steps to run Biyahe Budget using Git Bash:
+
+*Step 1: Clone the Repository*
+
+Open Git Bash and enter the following command:
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+*Step 2: Open the Project Folder*
+
+Navigate to the downloaded project folder:
+
+cd BiyaheBudget
+
+*Step 3: Compile the Java Files*
+
+Compile the Java source files according to their package structure and project configuration.
+
+*Step 4: Run the Program*
+
+Run the main Java class using the appropriate class name and classpath.
+
+*Step 5: Use the Application*
+
+Once the program starts, follow the instructions displayed in the console. Select your desired operation and enter the required trip information.
+
+## 📸 Sample Screenshots / Program Highlights
+
+Below are some screenshots that demonstrate the main functions of Biyahe Budget.
+
+*1. Main Menu*
+
+Insert screenshot of the application's main menu.
+
+*2. Fare Calculation*
+
+Insert screenshot showing individual, duo, or group fare calculation.
+
+*3. Student Discount*
+
+Insert screenshot showing the application of a student discount.
+
+*4. Fare Receipt*
+
+Insert screenshot of the generated fare receipt.
+
+*5. Budget Monitoring*
+
+Insert screenshot showing the recorded transportation expenses.
+
+## ⚠️ System Limitations
+
+Although Biyahe Budget provides useful fare calculation and budget monitoring features, it has several limitations:
+
+- It only supports jeepneys and tricycles.
 - It only covers transportation within Batangas.
-- It only recognizes regular and student passengers. Senior citizen and PWD discounts are not included.
-- It uses a simple fare calculation formula rather than the official fare matrix for every route.
+- It only recognizes regular and student passengers.
+- Senior citizen and PWD discounts are not included.
+- It uses a simple fare calculation formula instead of the official fare matrix for every route.
 - It does not provide maps, GPS tracking, or an online connection.
-- It currently operates as a console-based application rather than a mobile application.
+- It operates as a console-based application.
 - Trip records are not permanently saved. Once the program is closed, the saved trip information will be lost.
 
----
+## 🚀 Future Improvements
 
-### Future of Biyahe Budget .✦ ݁˖
+The team may consider implementing the following features to improve the application:
 
-If the team decides to improve and expand Biyahe Budget in the future, the following features may be implemented:
+- Graphical User Interface (GUI) for a more user-friendly experience.
+- Website or mobile application for easier access.
+- Integration of official fare matrices for more accurate fare calculations.
+- Support for additional transportation options.
+- Additional passenger categories, including senior citizens and PWDs.
+- Map and GPS integration to help commuters identify destinations.
+- Permanent storage of trip history and passenger records.
 
-✧ Graphical User Interface (GUI) for a more user-friendly experience.
+## 👥 Team Members
 
-✧ Website or mobile application for easier access.
+*DINOROBONG GRUPO – Team 5*
 
-✧ Integration of official fare matrices for more accurate fare calculations.
+*Course:* OOP 101 – Object-Oriented Programming  
+*Section:* IT-2105
 
-✧ Support for additional transportation options.
+| Team Member | Contribution |
+|---|---|
+| Kriz Lawrence G. Buela | Project Documentation and System Development |
+| Sherwin Martin P. Cablao | Project Documentation and System Development |
+| Humphrey Luiz C. Cube | Project Editing and System Development |
 
-✧ Additional passenger categories, including senior citizens and PWDs.
+## 🙏 Acknowledgment
 
-✧ Map and GPS integration to help commuters identify destinations.
+We would like to express our sincere gratitude to our instructor, *Ms. Fatima Marie P. Agdon, MSCS*, for her guidance, support, and knowledge throughout the development of this project.
 
-✧ Permanent storage of trip history and passenger records.
+We also thank our team members for their cooperation, contributions, and efforts in completing Biyahe Budget.
 
----
+This project helped us apply our knowledge of Java programming and Object-Oriented Programming principles in developing a practical application that addresses the transportation budgeting needs of commuters.
 
-### Project Contributors .✦ ݁˖
+## 🛠️ Tools and Technologies
 
-Biyahe Budget was developed by **DINOROBONG GRUPO**, Team 5, from IT-2105, as part of the OOP 101 – Object-Oriented Programming course.
-
-**Team Members**
-
-✧ **Kriz Lawrence G. Buela** – Project documentation and system development.
-
-✧ **Sherwin Martin P. Cablao** – Project documentation and system development.
-
-✧ **Humphrey Luiz C. Cube** – Project editing and system development.
-
-**Project Instructor**
-
-✧ **Ms. Fatima Marie P. Agdon, MSCS** – The team's professor in Object-Oriented Programming, who guided the team throughout the project.
-
-**Tools and Technologies**
-
-✧ Java – Main programming language used to develop the application.
-
-✧ Object-Oriented Programming (OOP) – Used to organize the system through classes, objects, inheritance, encapsulation, polymorphism, and abstraction.
-
-✧ GitHub – Used for the project's code repository and development collaboration.
+- *Java* – Main programming language used to develop the application.
+- *Object-Oriented Programming (OOP)* – Used to organize the system through encapsulation, inheritance, polymorphism, and abstraction.
+- *GitHub* – Used to store the project's source code and support development collaboration.
 
 ---
 
-**Biyahe Budget – Making Every Ride Easier to Calculate and Every Budget Easier to Manage.**
+### 💙 Thank You for Visiting Biyahe Budget!
+
+We hope this project demonstrates how a simple Java application can help make transportation fare calculations easier and assist commuters in managing their everyday travel expenses.
+
+*Biyahe Budget – Making Every Ride Easier to Calculate and Every Budget Easier to Manage.*
