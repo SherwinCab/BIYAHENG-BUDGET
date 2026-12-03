@@ -107,23 +107,28 @@ Below are some screenshots that demonstrate the main functions of Biyahe Budget.
 
 *1. Main Menu*
 
-Insert screenshot of the application's main menu.
+<img width="1360" height="720" alt="935722458_1817038502906287_7206154656240280267_n" src="https://github.com/user-attachments/assets/69aa5b42-0762-4680-a78b-1835f3da5485" />
+
 
 *2. Fare Calculation*
 
-Insert screenshot showing individual, duo, or group fare calculation.
+<img width="1360" height="720" alt="939929920_1669026254760872_2484841660941219193_n" src="https://github.com/user-attachments/assets/ee8f7c1a-e4f8-4d43-89af-23ea84ba51c4" />
+
 
 *3. Student Discount*
 
-Insert screenshot showing the application of a student discount.
+<img width="1360" height="720" alt="933126524_1595946965890343_7465284751786705080_n" src="https://github.com/user-attachments/assets/e5d5f5ce-84d7-451e-9a94-46593dae752d" />
+
 
 *4. Fare Receipt*
 
-Insert screenshot of the generated fare receipt.
+<img width="1360" height="720" alt="935722458_1817038502906287_7206154656240280267_n" src="https://github.com/user-attachments/assets/451cc499-9a93-410d-9db1-bc18aa9ed0b8" />
+
 
 *5. Budget Monitoring*
 
-Insert screenshot showing the recorded transportation expenses.
+<img width="1360" height="720" alt="940768281_1475035007929140_6858653733481277759_n" src="https://github.com/user-attachments/assets/6c976ae1-2893-4113-a148-a81cc4710fbc" />
+
 
 ## ⚠️ System Limitations
 
