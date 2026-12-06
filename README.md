@@ -68,8 +68,8 @@ BiyaheBudget/
 
 The UML diagrams illustrate the structure and relationships of the classes used in Biyahe Budget.
 
-- Class Diagram
-- Use Case Diagram (if included in the project)
+<img width="6267" height="6555" alt="diagram" src="https://github.com/user-attachments/assets/2818fab8-3931-4dae-8b0c-a1c3dcbd765c" />
+
 
 Insert your actual UML diagrams here.
 
